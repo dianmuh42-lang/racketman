@@ -1,0 +1,6 @@
+packages:
+  - apps/admin
+allowBuilds:
+  esbuild: true
+  sharp: true
+  unrs-resolver: true
